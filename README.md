@@ -39,7 +39,7 @@ npm run build
 ## Customisation
 
 Edit `src/App.jsx` to update:
-- **Your name** — search for "Alex Rivera"
+- **Your name** — search for "saad khan"
 - **Skills** — update the `skills` array at the top
 - **Projects** — update the `projects` array
 - **Timeline** — update the `timeline` array
